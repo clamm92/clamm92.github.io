@@ -84,7 +84,7 @@ export const experienceData = [
     ],
   },
   {
-    slug: "ibm-fall-2026",
+    slug: "ibm",
     section: "professional",
     type: "internship",
     status: "current",
