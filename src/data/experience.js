@@ -108,7 +108,11 @@ export const experienceData = [
       {
         type: "gallery",
         title: "Photos",
-        images: [],
+        images: [
+          "/ibm-logo.png",
+          "/ibm-office-window.png",
+          "/mississippi-river-view.png",
+        ],
       },
       {
         type: "overview",
