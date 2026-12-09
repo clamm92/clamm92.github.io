@@ -57,7 +57,7 @@ function Footer() {
           ))}
         </div>
 
-        <p className="site-footer-meta">Last updated: November 2026</p>
+        <p className="site-footer-meta">Last updated: December 2026</p>
       </div>
     </footer>
   );

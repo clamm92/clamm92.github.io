@@ -1,13 +1,13 @@
 export const TIMELINE_SECTIONS = [
   {
-    key: "education",
-    heading: "Education",
+    key: "professional",
+    heading: "Work & Internships",
     sortBy: "dateStart",
     sortDirection: "desc",
   },
   {
-    key: "professional",
-    heading: "Work & Internships",
+    key: "education",
+    heading: "Education",
     sortBy: "dateStart",
     sortDirection: "desc",
   },

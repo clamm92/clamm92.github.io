@@ -7,12 +7,12 @@ export const experienceData = [
     sortOrder: 20,
     dateStart: "2023-09",
 
-    title: "Bachelor's in Informatics",
+    title: "Bachelor of Science, Informatics",
     organization: "University of Washington",
     link: "https://ischool.uw.edu/programs/informatics",
     location: "Seattle, WA",
-    dates: "Sep 2023 – June 2027",
-    tagline: "Full-stack development with a focus on UX design and product management.",
+    dates: "Sep 2023 - Jun 2027",
+    tagline: "Full-stack development with experiences in UX design, product management, and data science.",
     accentColor: "#4b2e83",
 
     preview: {
@@ -23,7 +23,7 @@ export const experienceData = [
       {
         type: "overview",
         text:
-          "Pursuing a Bachelor's in Informatics at the UW Information School, with coursework spanning software engineering, UX design, product management, and data science. Fourth-year student actively seeking full-time software roles after graduation.",
+          "Pursuing a Bachelor's in Informatics at the UW Information School, with coursework spanning software engineering, UX design, product management, and data science.",
       },
       {
         type: "bullets",
@@ -52,12 +52,13 @@ export const experienceData = [
     type: "education",
     status: "past",
     sortOrder: 10,
-    dateStart: "2021-09",
+    dateStart: "2019-09",
 
     title: "High School Diploma",
     organization: "Mountain View High School",
+    link: "https://mvhs.evergreenps.org/",
     location: "Vancouver, WA",
-    dates: "2021 – 2023",
+    dates: "Sep 2019 - Jun 2023",
     tagline: "Graduated while balancing school with my first job and long-term fitness goals.",
     accentColor: "#2563eb",
 
@@ -86,27 +87,70 @@ export const experienceData = [
     slug: "ibm-fall-2026",
     section: "professional",
     type: "internship",
-    status: "incoming",
+    status: "current",
     sortOrder: 40,
-    dateStart: "2026-10",
-
-    title: "Application Developer Intern",
+    dateStart: "2026-09",
+  
+    title: "Software Engineering Intern",
     organization: "IBM",
     link: "https://www.ibm.com/",
     location: "Baton Rouge, LA",
-    dates: "Oct 2026 – Dec 2026",
-    tagline: "Incoming application developer internship.",
+    dates: "Sep 2026 - Dec 2026",
+    tagline:
+      "Built an LLM-powered Jira assistant that supported the entire team's day-to-day work.",
     accentColor: "#0f62fe",
-
+  
     preview: {
-      tags: ["Application development", "Incoming"],
+      tags: ["Python", "FastAPI", "LLM tool calling"],
     },
-
+  
     contentBlocks: [
+      {
+        type: "gallery",
+        title: "Photos",
+        images: [],
+      },
       {
         type: "overview",
         text:
-          "Starting as an Application Developer Intern with IBM from October through December 2026. Details on team and project focus will be updated as the role begins.",
+          "Spent the fall as a Software Engineering Intern at IBM Consulting, working on a large enterprise ERP and HCM rollout. I took on the team's manual Jira workload as the sole developer, interviewing technical and functional teammates who dealt with Jira on a daily basis and building an AI assistant that lets teammates search, update, and report on tickets in plain English. I owned the project from the first interview through the final presentation and handoff.",
+      },
+      {
+        type: "bullets",
+        title: "What I did",
+        items: [
+          "Architected and shipped an LLM-powered Jira assistant using FastAPI, React, and Claude API tool calling, which 50+ IBMers adopted within 4 weeks and which cut routine ticket-update time by an estimated 70%",
+          "Integrated the Jira REST API with human approval for every AI edit, so the model only proposes changes and a person reviews and applies them, safely handling about 100 operations weekly",
+          "Translated 10+ stakeholder interviews into specs for search, updates, and reporting, which drove adoption because every feature came from how the team already talked about their work",
+          "Automated Excel-to-Jira sync for 300+ tickets, saving about 15 hours of manual entry and keeping the project trackers current",
+        ],
+      },
+      {
+        type: "text",
+        title: "Leadership & problem solving",
+        text:
+          "Met regularly with the project manager and talked with people from both the functional and technical sides of the IBM teams, which kept me building something relevant and helped me write a glossary and examples in the team's own language. During AI development, I paid attention to input versus output token costs and compared Claude Sonnet 5.5 against OpenAI's GPT Sol 6.2 on accuracy, cost, and latency, and Claude came out ahead. That pushed me to trim the system prompt and constrain responses to schemas so outputs stayed predictable. It also taught me to only use an LLM when a piece of code could not do the job, and to treat ticket text and spreadsheet cells as data to guard against prompt injection.",
+      },
+      {
+        type: "text",
+        title: "Impact & takeaways",
+        text:
+          "Presented the finished product to 50+ people, including my teammates and leaders from the office. The assistant is hosted and in regular use by the team, and I left setup docs, a decisions log, and handoff notes so any developer who wants to add new capabilities can jump right in. I worked with a short project timeline and without a few tools I expected to have, which taught me to reach out early, ask for what I need, and continue building with what is available.",
+      },
+      {
+        type: "skills",
+        title: "Skills",
+        items: [
+          "Python",
+          "FastAPI",
+          "React",
+          "TypeScript",
+          "LLM tool calling",
+          "Evals",
+          "Prompt injection defense",
+          "Jira REST API",
+          "Stakeholder interviews",
+        ],
       },
     ],
   },
@@ -114,7 +158,7 @@ export const experienceData = [
     slug: "applied-materials",
     section: "professional",
     type: "internship",
-    status: "current",
+    status: "past",
     sortOrder: 35,
     dateStart: "2026-06",
 
@@ -122,7 +166,7 @@ export const experienceData = [
     organization: "Applied Materials",
     link: "https://www.appliedmaterials.com/",
     location: "Santa Clara, CA",
-    dates: "Jun 2026 – Sep 2026",
+    dates: "Jun 2026 - Sep 2026",
     tagline:
       "Built a production manufacturing tool from a 35-page systems spec, end-to-end.",
     accentColor: "#00629b",
@@ -166,7 +210,7 @@ export const experienceData = [
         type: "text",
         title: "Impact & takeaways",
         text:
-          "Presented the finished tool to 200+ attendees, including the company's CEO, at the internship's capstone showcase. The tool moved beyond the demo into real daily use: 30+ lab engineers now rely on it directly, and the in-app chatbot resolves natural language queries in seconds, noticeably quicker than digging through the tool manually. The internship pushed me past pure coding into product thinking: understanding who a tool is actually for, and building something people choose to rely on.",
+          "Presented the finished tool to 200+ attendees, including the company's CEO, at the internship capstone showcase. Beyond the demo, the tool has become part of daily workflows, with 30+ lab engineers using it directly. Its in-app chatbot answers natural language queries in seconds, making it noticeably faster to find information than navigating the tool manually. The internship pushed me beyond coding into product thinking, teaching me to focus on who a tool is for and build something people choose to rely on.",
       },
       {
         type: "skills",
@@ -195,9 +239,9 @@ export const experienceData = [
     organization: "Coding with Kids",
     link: "https://www.codingwithkids.com/",
     location: "Portland, OR",
-    dates: "May 2025 – Sep 2025",
+    dates: "May 2025 - Sep 2025",
     tagline: "Taught 120+ students across 12 weeks of coding camps and classes.",
-    accentColor: "#9333ea",
+    accentColor: "#e06426",
 
     preview: {
       tags: ["Python", "Java", "Teaching"],
@@ -255,7 +299,7 @@ export const experienceData = [
     organization: "Fred Meyer",
     link: "https://www.fredmeyer.com/",
     location: "Vancouver, WA",
-    dates: "Sep 2021 – May 2023",
+    dates: "Sep 2021 - May 2023",
     tagline: "Customer-facing retail role during high school and early college.",
     accentColor: "#dc2626",
 
