@@ -5,6 +5,7 @@ import {
   isExternalGalleryImage,
   openExternalGalleryImage,
 } from "../../utils/galleryImage";
+import FadeImage from "../FadeImage";
 
 function DetailGalleryThumbs({
   images,
@@ -31,7 +32,7 @@ function DetailGalleryThumbs({
           <button
             key={imgSrc}
             type="button"
-            className="detail-panel-gallery-thumb"
+            className="detail-panel-gallery-thumb img-skeleton"
             onClick={() => handleImageClick(image, index)}
             aria-label={getGalleryThumbAriaLabel(
               image,
@@ -40,7 +41,7 @@ function DetailGalleryThumbs({
               enlargeActionLabel
             )}
           >
-            <img src={imgSrc} alt="" loading="lazy" decoding="async" />
+            <FadeImage src={imgSrc} alt="" loading="lazy" decoding="async" />
             {isExternal && (
               <span className="detail-panel-gallery-badge" aria-hidden="true">
                 PDF

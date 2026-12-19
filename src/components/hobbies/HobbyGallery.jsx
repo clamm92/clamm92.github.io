@@ -3,6 +3,7 @@ import { groupGalleryPhotos } from "../../data/hobbies";
 import { useBodyScrollLock } from "../../hooks/useBodyScrollLock";
 import { useEscapeKey } from "../../hooks/useEscapeKey";
 import { useInView } from "../../hooks/useInView";
+import FadeImage from "../FadeImage";
 
 function GalleryPhotoButton({ photo, index, variant, onOpen }) {
   const className =
@@ -18,15 +19,15 @@ function GalleryPhotoButton({ photo, index, variant, onOpen }) {
     >
       <button
         type="button"
-        className={
+        className={`img-skeleton ${
           variant === "mosaic"
             ? "hobby-gallery-item-frame"
             : "hobby-gallery-scroll-button"
-        }
+        }`}
         onClick={() => onOpen(photo)}
         aria-label={`Expand photo: ${photo.caption}`}
       >
-        <img
+        <FadeImage
           src={photo.src}
           alt=""
           className={
@@ -35,6 +36,7 @@ function GalleryPhotoButton({ photo, index, variant, onOpen }) {
               : "hobby-gallery-scroll-img"
           }
           loading="lazy"
+          decoding="async"
         />
         {variant === "mosaic" ? (
           <span className="hobby-gallery-item-caption">{photo.caption}</span>
